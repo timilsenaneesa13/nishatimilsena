@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Nisha Timilsena — Public Health Insights</title>
+    <link>https://nishatimilsena.com.np/blog.html</link>
+    <description>Evidence-based perspectives on public health, community engagement, and health equity in Nepal.</description>
+    <language>en-us</language>
+    <atom:link href="https://nishatimilsena.com.np/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Building Resilient Community Health Systems in Remote Nepal</title>
+      <link>https://nishatimilsena.com.np/blog.html#community-health</link>
+      <description>Reflections on strengthening primary healthcare delivery in underserved districts through evidence-based programming and local partnership.</description>
+      <pubDate>Mon, 15 Jan 2026 00:00:00 GMT</pubDate>
+      <guid>https://nishatimilsena.com.np/blog.html#community-health</guid>
+    </item>
+    <item>
+      <title>Youth Advocacy in Public Health: Lessons from the Field</title>
+      <link>https://nishatimilsena.com.np/blog.html#youth-advocacy</link>
+      <description>How young public health professionals can drive meaningful change through ethical leadership and community-centered action.</description>
+      <pubDate>Wed, 03 Jan 2026 00:00:00 GMT</pubDate>
+      <guid>https://nishatimilsena.com.np/blog.html#youth-advocacy</guid>
+    </item>
+    <item>
+      <title>Understanding Flood-Based Financing for Health Resilience</title>
+      <link>https://nishatimilsena.com.np/blog.html#flood-financing</link>
+      <description>An introductory overview of innovative financing mechanisms that support health system preparedness in climate-vulnerable regions.</description>
+      <pubDate>Fri, 08 Dec 2025 00:00:00 GMT</pubDate>
+      <guid>https://nishatimilsena.com.np/blog.html#flood-financing</guid>
+    </item>
+  </channel>
+</rss>
